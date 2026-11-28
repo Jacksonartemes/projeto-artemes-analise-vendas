@@ -1,0 +1,601 @@
+﻿pedido_id,data_pedido,regiao,categoria,produto,quantidade,valor_unitario,desconto_percentual,tipo_cliente,forma_pagamento,valor_venda
+PED0483,2025-01-01,Sul,Vestuário,Tênis,1,69.75,0.1,Recorrente,Cartão de débito,70.31
+PED0512,2025-01-03,Centro-Oeste,Alimentos,Suco,1,14.43,0.0,Novo,Pix,14.43
+PED0189,2025-01-03,Sudeste,Alimentos,Café,5,34.13,0.0,Recorrente,Cartão de crédito,191.13
+PED0169,2025-01-04,Norte,Casa,Jogo de copos,1,138.62,0.0,Novo,Pix,138.62
+PED0192,2025-01-06,Centro-Oeste,Casa,Organizador,2,126.77,0.0,Recorrente,Cartão de débito,283.96
+PED0534,2025-01-08,Sudeste,Alimentos,Café,1,43.08,0.0,Novo,Pix,43.08
+PED0472,2025-01-08,Sudeste,Vestuário,Tênis,2,176.91,0.15,Recorrente,Pix,336.84
+PED0375,2025-01-09,Nordeste,Eletrônicos,Mouse sem fio,1,82.79,0.1,Novo,Cartão de débito,74.51
+PED0350,2025-01-11,Nordeste,Eletrônicos,Fone Bluetooth,1,67.5,0.1,Novo,Pix,60.75
+PED0023,2025-01-11,Sul,Papelaria,Caneta,2,60.48,0.05,Recorrente,Pix,128.7
+PED0494,2025-01-12,Nordeste,Casa,Organizador,1,67.14,0.0,Recorrente,Cartão de débito,75.2
+PED0531,2025-01-12,Sul,Alimentos,Suco,2,32.75,0.0,Recorrente,Pix,73.36
+PED0486,2025-01-13,Sudeste,Vestuário,Calça,1,186.89,0.1,Novo,Pix,168.2
+PED0515,2025-01-14,Sul,Casa,Luminária,1,133.14,0.0,Novo,Cartão de crédito,133.14
+PED0068,2025-01-14,Sul,Casa,Luminária,1,128.65,0.05,Recorrente,Cartão de débito,136.88
+PED0453,2025-01-15,Nordeste,Alimentos,Café,1,18.36,0.0,Novo,Pix,18.36
+PED0228,2025-01-16,Nordeste,Vestuário,Calça,1,223.44,0.0,Novo,Pix,223.44
+PED0279,2025-01-16,Sudeste,Papelaria,Agenda,1,39.2,0.05,Novo,Cartão de débito,37.24
+PED0111,2025-01-17,Sul,Vestuário,Camiseta,1,34.69,0.05,Novo,Cartão de crédito,32.96
+PED0415,2025-01-19,Nordeste,Eletrônicos,Mouse sem fio,4,222.84,0.1,Recorrente,Pix,898.49
+PED0465,2025-01-19,Nordeste,Vestuário,Camiseta,2,116.71,0.0,Recorrente,Cartão de crédito,261.43
+PED0154,2025-01-20,Centro-Oeste,Vestuário,Camiseta,5,44.37,0.0,Novo,Pix,221.85
+PED0487,2025-01-20,Sudeste,Vestuário,Tênis,3,125.3,0.15,Novo,Pix,319.52
+PED0165,2025-01-20,Sul,Vestuário,Calça,2,212.71,0.1,Novo,Cartão de débito,382.88
+PED0511,2025-01-20,Nordeste,Eletrônicos,Fone Bluetooth,5,81.07,0.05,Recorrente,Cartão de débito,431.29
+PED0493,2025-01-22,Nordeste,Alimentos,Café,2,23.83,0.0,Novo,Cartão de crédito,47.66
+PED0119,2025-01-22,Sudeste,Vestuário,Tênis,2,53.74,0.0,Recorrente,Cartão de débito,120.38
+PED0357,2025-01-22,Sudeste,Alimentos,Suco,1,28.59,0.0,Recorrente,Cartão de débito,32.02
+PED0271,2025-01-23,Sudeste,Eletrônicos,Fone Bluetooth,3,168.29,0.1,Recorrente,Cartão de débito,508.91
+PED0177,2025-01-24,Sudeste,Vestuário,Camiseta,1,214.37,0.1,Recorrente,Cartão de crédito,216.08
+PED0049,2025-01-24,Sudeste,Alimentos,Café,1,30.99,0.1,Recorrente,Pix,31.24
+PED0213,2025-01-25,Sul,Eletrônicos,Mouse sem fio,1,253.68,0.15,Recorrente,Cartão de débito,241.5
+PED0516,2025-01-26,Norte,Eletrônicos,Carregador,1,414.22,0.0,Recorrente,Pix,463.93
+PED0110,2025-01-26,Centro-Oeste,Papelaria,Agenda,4,52.92,0.0,Recorrente,Cartão de crédito,237.08
+PED0578,2025-01-26,Nordeste,Vestuário,Calça,2,69.36,0.15,Novo,Pix,117.91
+PED0071,2025-01-26,Nordeste,Casa,Organizador,1,170.34,0.1,Recorrente,Dinheiro,171.7
+PED0139,2025-01-26,Nordeste,Alimentos,Suco,1,38.3,0.0,Recorrente,Cartão de crédito,42.9
+PED0082,2025-01-27,Nordeste,Vestuário,Camiseta,2,111.5,0.1,Novo,Pix,200.7
+PED0172,2025-01-27,Sudeste,Vestuário,Tênis,4,157.88,0.0,Recorrente,Pix,707.3
+PED0378,2025-01-27,Centro-Oeste,Vestuário,Camiseta,3,100.31,0.05,Recorrente,Pix,320.19
+PED0150,2025-01-28,Sudeste,Eletrônicos,Fone Bluetooth,4,259.2,0.1,Novo,Cartão de débito,933.12
+PED0499,2025-01-29,Sul,Casa,Jogo de copos,1,157.07,0.0,Recorrente,Cartão de crédito,175.92
+PED0475,2025-01-29,Sul,Casa,Organizador,3,133.21,0.1,Recorrente,Cartão de crédito,402.83
+PED0582,2025-01-30,Norte,Vestuário,Tênis,1,175.79,0.1,Recorrente,Dinheiro,177.2
+PED0186,2025-01-30,Nordeste,Alimentos,Biscoito,4,42.28,0.05,Novo,Cartão de débito,160.66
+PED0299,2025-01-31,Nordeste,Alimentos,Biscoito,1,43.38,0.15,Novo,Cartão de débito,36.87
+PED0162,2025-02-01,Nordeste,Papelaria,Agenda,1,50.56,0.1,Novo,Cartão de crédito,45.5
+PED0132,2025-02-02,Norte,Papelaria,Agenda,2,36.96,0.05,Novo,Dinheiro,70.22
+PED0238,2025-02-02,Sul,Alimentos,Suco,1,48.48,0.05,Novo,Pix,46.06
+PED0096,2025-02-03,Sudeste,Alimentos,Biscoito,1,17.49,0.1,Novo,Cartão de crédito,15.74
+PED0059,2025-02-04,Sudeste,Eletrônicos,Carregador,1,86.56,0.05,Novo,Dinheiro,82.23
+PED0194,2025-02-04,Norte,Alimentos,Café,1,52.43,0.05,Novo,Cartão de crédito,49.81
+PED0080,2025-02-04,Nordeste,Alimentos,Café,2,15.76,0.15,Recorrente,Cartão de crédito,30.01
+PED0412,2025-02-04,Sudeste,Alimentos,Suco,1,9.58,0.1,Recorrente,Pix,9.66
+PED0013,2025-02-05,Sul,Alimentos,Café,2,51.57,0.0,Novo,Cartão de crédito,103.14
+PED0349,2025-02-05,Sul,Vestuário,Tênis,3,183.42,0.0,Novo,Cartão de crédito,550.26
+PED0595,2025-02-05,Sul,Eletrônicos,Mouse sem fio,2,262.13,0.1,Recorrente,Pix,528.45
+PED0382,2025-02-06,Sudeste,Papelaria,Caneta,4,14.38,0.0,Novo,Cartão de débito,57.52
+PED0495,2025-02-06,Sudeste,Alimentos,Biscoito,1,54.8,0.05,Recorrente,Cartão de crédito,58.31
+PED0057,2025-02-06,Sul,Vestuário,Camiseta,1,115.09,0.05,Recorrente,Pix,122.46
+PED0600,2025-02-07,Sudeste,Alimentos,Biscoito,2,6.32,0.0,Recorrente,Cartão de débito,14.16
+PED0367,2025-02-08,Sul,Alimentos,Biscoito,4,12.68,0.0,Novo,Cartão de débito,50.72
+PED0009,2025-02-08,Sudeste,Eletrônicos,Mouse sem fio,1,246.54,0.05,Novo,Cartão de crédito,234.21
+PED0118,2025-02-08,Norte,Alimentos,Biscoito,2,39.84,0.1,Novo,Cartão de débito,71.71
+PED0574,2025-02-08,Sudeste,Alimentos,Biscoito,1,8.97,0.0,Recorrente,Cartão de crédito,10.05
+PED0109,2025-02-10,Centro-Oeste,Eletrônicos,Fone Bluetooth,3,238.72,0.0,Novo,Dinheiro,716.16
+PED0101,2025-02-11,Nordeste,Papelaria,Caneta,2,44.44,0.0,Novo,Cartão de crédito,88.88
+PED0594,2025-02-12,Sul,Vestuário,Camiseta,1,107.9,0.0,Recorrente,Dinheiro,120.85
+PED0330,2025-02-13,Sudeste,Casa,Luminária,1,177.85,0.0,Novo,Cartão de crédito,177.85
+PED0317,2025-02-13,Norte,Casa,Organizador,1,53.12,0.0,Novo,Cartão de crédito,53.12
+PED0473,2025-02-15,Centro-Oeste,Eletrônicos,Mouse sem fio,3,396.64,0.05,Recorrente,Pix,1266.07
+PED0270,2025-02-15,Nordeste,Eletrônicos,Fone Bluetooth,2,89.63,0.0,Novo,Pix,179.26
+PED0551,2025-02-16,Nordeste,Vestuário,Tênis,1,184.14,0.0,Recorrente,Pix,206.24
+PED0564,2025-02-16,Nordeste,Alimentos,Café,3,32.81,0.0,Novo,Cartão de crédito,98.43
+PED0124,2025-02-17,Sul,Vestuário,Camiseta,1,129.64,0.0,Recorrente,Pix,145.2
+PED0125,2025-02-17,Norte,Eletrônicos,Carregador,1,107.25,0.0,Novo,Pix,107.25
+PED0175,2025-02-18,Norte,Eletrônicos,Carregador,1,192.78,0.05,Recorrente,Cartão de crédito,205.12
+PED0199,2025-02-18,Sudeste,Eletrônicos,Mouse sem fio,3,192.49,0.0,Novo,Pix,577.47
+PED0115,2025-02-18,Sudeste,Eletrônicos,Mouse sem fio,1,326.63,0.0,Novo,Pix,326.63
+PED0576,2025-02-18,Sudeste,Vestuário,Tênis,1,137.11,0.0,Novo,Pix,137.11
+PED0286,2025-02-19,Nordeste,Vestuário,Calça,1,215.94,0.1,Novo,Pix,194.35
+PED0331,2025-02-19,Nordeste,Alimentos,Suco,1,53.73,0.0,Novo,Cartão de débito,53.73
+PED0156,2025-02-20,Nordeste,Alimentos,Biscoito,5,36.51,0.1,Novo,Cartão de crédito,164.3
+PED0058,2025-02-20,Nordeste,Vestuário,Tênis,1,206.54,0.0,Recorrente,Cartão de crédito,231.32
+PED0467,2025-02-21,Nordeste,Alimentos,Café,3,52.66,0.0,Recorrente,Cartão de débito,176.94
+PED0002,2025-02-22,Sudeste,Vestuário,Calça,2,201.97,0.0,Novo,Cartão de débito,403.94
+PED0469,2025-02-22,Norte,Eletrônicos,Fone Bluetooth,2,330.31,0.05,Novo,Cartão de débito,627.59
+PED0140,2025-02-22,Centro-Oeste,Eletrônicos,Fone Bluetooth,1,176.71,0.05,Novo,Cartão de débito,167.87
+PED0144,2025-02-22,Norte,Vestuário,Tênis,1,141.15,0.0,Novo,Pix,141.15
+PED0395,2025-02-24,Sul,Eletrônicos,Carregador,2,161.08,0.1,Recorrente,Pix,324.74
+PED0216,2025-02-25,Sul,Alimentos,Suco,2,25.52,0.1,Recorrente,Cartão de débito,51.45
+PED0389,2025-02-25,Nordeste,Eletrônicos,Carregador,1,272.34,0.05,Novo,Cartão de crédito,258.72
+PED0452,2025-02-25,Nordeste,Papelaria,Agenda,3,53.49,0.0,Novo,Cartão de débito,160.47
+PED0377,2025-02-25,Centro-Oeste,Papelaria,Caderno,1,47.98,0.0,Recorrente,Cartão de débito,53.74
+PED0136,2025-02-27,Sudeste,Eletrônicos,Carregador,1,327.55,0.05,Recorrente,Pix,348.51
+PED0358,2025-02-27,Sudeste,Alimentos,Suco,1,21.08,0.0,Novo,Cartão de crédito,21.08
+PED0021,2025-02-27,Sudeste,Alimentos,Café,4,40.92,0.0,Novo,Pix,163.68
+PED0218,2025-02-28,Sudeste,Eletrônicos,Fone Bluetooth,1,339.27,0.0,Novo,Pix,339.27
+PED0326,2025-02-28,Nordeste,Alimentos,Café,1,10.42,0.05,Novo,Cartão de crédito,9.9
+PED0529,2025-03-01,Sudeste,Alimentos,Café,2,40.0,0.1,Novo,Cartão de crédito,72.0
+PED0577,2025-03-02,Centro-Oeste,Papelaria,Agenda,3,22.47,0.0,Recorrente,Cartão de crédito,75.5
+PED0361,2025-03-03,Sudeste,Papelaria,Caderno,1,22.02,0.0,Recorrente,Dinheiro,24.66
+PED0224,2025-03-04,Sudeste,Papelaria,Caneta,1,41.26,0.0,Novo,Pix,41.26
+PED0479,2025-03-04,Sudeste,Alimentos,Suco,3,18.53,0.1,Recorrente,Pix,56.03
+PED0348,2025-03-05,Sul,Casa,Organizador,5,19.21,0.0,Recorrente,Pix,107.58
+PED0598,2025-03-05,Sudeste,Alimentos,Biscoito,1,42.81,0.0,Novo,Cartão de crédito,42.81
+PED0045,2025-03-05,Sudeste,Alimentos,Suco,1,34.67,0.0,Novo,Cartão de crédito,34.67
+PED0090,2025-03-06,Sudeste,Vestuário,Tênis,1,250.15,0.0,Novo,Cartão de crédito,250.15
+PED0031,2025-03-06,Sul,Alimentos,Suco,1,7.45,0.1,Novo,Dinheiro,6.7
+PED0200,2025-03-07,Sudeste,Casa,Jogo de copos,2,159.06,0.1,Novo,Cartão de débito,286.31
+PED0263,2025-03-07,Sudeste,Casa,Jogo de copos,2,155.15,0.1,Novo,Pix,279.27
+PED0305,2025-03-07,Sul,Alimentos,Biscoito,2,26.58,0.1,Recorrente,Pix,53.59
+PED0380,2025-03-07,Nordeste,Alimentos,Café,4,14.17,0.0,Recorrente,Pix,63.48
+PED0561,2025-03-08,Norte,Eletrônicos,Mouse sem fio,3,256.11,0.0,Novo,Cartão de crédito,768.33
+PED0340,2025-03-08,Norte,Papelaria,Caderno,3,49.99,0.0,Novo,Pix,149.97
+PED0303,2025-03-08,Norte,Vestuário,Calça,3,203.14,0.0,Novo,Cartão de crédito,609.42
+PED0084,2025-03-09,Centro-Oeste,Eletrônicos,Mouse sem fio,2,101.62,0.05,Recorrente,Pix,216.25
+PED0313,2025-03-09,Sul,Casa,Jogo de copos,1,23.87,0.05,Recorrente,Cartão de débito,25.4
+PED0212,2025-03-09,Norte,Vestuário,Camiseta,1,257.86,0.05,Recorrente,Pix,274.36
+PED0137,2025-03-10,Nordeste,Papelaria,Caneta,1,15.68,0.0,Novo,Pix,15.68
+PED0388,2025-03-10,Norte,Papelaria,Agenda,2,26.54,0.15,Novo,Cartão de débito,45.12
+PED0225,2025-03-11,Sudeste,Casa,Organizador,1,103.8,0.0,Novo,Cartão de crédito,103.8
+PED0086,2025-03-11,Nordeste,Eletrônicos,Carregador,1,355.91,0.05,Recorrente,Pix,378.69
+PED0244,2025-03-12,Centro-Oeste,Vestuário,Camiseta,4,247.03,0.0,Novo,Cartão de débito,988.12
+PED0148,2025-03-13,Centro-Oeste,Vestuário,Tênis,4,250.51,0.1,Novo,Cartão de débito,901.84
+PED0391,2025-03-15,Sudeste,Alimentos,Suco,1,8.04,0.0,Novo,Pix,8.04
+PED0113,2025-03-15,Sudeste,Casa,Luminária,4,179.28,0.0,Novo,Pix,717.12
+PED0543,2025-03-15,Sudeste,Alimentos,Suco,2,12.32,0.05,Novo,Cartão de débito,23.41
+PED0152,2025-03-15,Nordeste,Papelaria,Caneta,1,31.75,0.05,Recorrente,Pix,33.78
+PED0520,2025-03-17,Sul,Alimentos,Biscoito,4,30.36,0.1,Recorrente,Pix,122.41
+PED0050,2025-03-17,Norte,Eletrônicos,Carregador,3,183.09,0.0,Recorrente,Cartão de débito,615.18
+PED0329,2025-03-18,Sudeste,Alimentos,Biscoito,1,35.51,0.05,Novo,Pix,33.73
+PED0167,2025-03-18,Nordeste,Alimentos,Café,2,54.65,0.05,Novo,Cartão de crédito,103.84
+PED0094,2025-03-18,Nordeste,Vestuário,Camiseta,1,144.19,0.0,Novo,Cartão de crédito,144.19
+PED0091,2025-03-19,Nordeste,Eletrônicos,Carregador,1,338.05,0.0,Novo,Pix,338.05
+PED0267,2025-03-19,Sul,Casa,Organizador,2,179.71,0.1,Novo,Pix,323.48
+PED0393,2025-03-20,Sudeste,Vestuário,Tênis,2,168.45,0.0,Recorrente,Cartão de crédito,377.33
+PED0042,2025-03-21,Sudeste,Alimentos,Suco,2,9.52,0.1,Novo,Cartão de débito,17.14
+PED0171,2025-03-21,Nordeste,Casa,Organizador,1,81.9,0.0,Novo,Pix,81.9
+PED0174,2025-03-22,Sudeste,Papelaria,Caderno,1,72.1,0.0,Recorrente,Pix,80.75
+PED0242,2025-03-22,Sudeste,Alimentos,Biscoito,3,10.03,0.0,Novo,Pix,30.09
+PED0390,2025-03-22,Sudeste,Alimentos,Café,4,8.32,0.0,Novo,Cartão de débito,33.28
+PED0519,2025-03-26,Nordeste,Eletrônicos,Carregador,2,46.64,0.05,Recorrente,Cartão de crédito,99.25
+PED0168,2025-03-27,Norte,Alimentos,Suco,3,26.01,0.0,Novo,Cartão de crédito,78.03
+PED0007,2025-03-27,Sul,Alimentos,Biscoito,1,39.09,0.0,Recorrente,Pix,43.78
+PED0065,2025-03-27,Nordeste,Alimentos,Suco,2,15.59,0.0,Novo,Cartão de crédito,31.18
+PED0190,2025-03-28,Sudeste,Casa,Jogo de copos,1,64.22,0.0,Novo,Cartão de crédito,64.22
+PED0581,2025-03-28,Sudeste,Vestuário,Tênis,3,164.77,0.05,Novo,Pix,469.59
+PED0208,2025-03-29,Nordeste,Alimentos,Biscoito,1,17.36,0.1,Novo,Pix,15.62
+PED0191,2025-03-30,Nordeste,Papelaria,Agenda,1,23.34,0.05,Recorrente,Pix,24.83
+PED0219,2025-03-30,Sudeste,Papelaria,Caderno,2,35.87,0.0,Recorrente,Pix,80.35
+PED0294,2025-03-30,Norte,Eletrônicos,Mouse sem fio,1,340.1,0.0,Recorrente,Pix,380.91
+PED0532,2025-04-01,Sudeste,Alimentos,Biscoito,1,9.7,0.05,Novo,Cartão de débito,9.21
+PED0053,2025-04-01,Sudeste,Alimentos,Café,2,52.21,0.0,Novo,Pix,104.42
+PED0234,2025-04-02,Sudeste,Vestuário,Calça,1,77.94,0.0,Novo,Pix,77.94
+PED0502,2025-04-02,Nordeste,Papelaria,Caderno,3,32.66,0.0,Recorrente,Cartão de crédito,109.74
+PED0251,2025-04-03,Nordeste,Alimentos,Biscoito,5,37.43,0.1,Recorrente,Cartão de débito,188.65
+PED0231,2025-04-03,Sudeste,Eletrônicos,Mouse sem fio,1,122.35,0.0,Recorrente,Pix,137.03
+PED0547,2025-04-03,Sudeste,Vestuário,Camiseta,3,89.45,0.05,Recorrente,Cartão de crédito,285.52
+PED0492,2025-04-04,Sudeste,Alimentos,Suco,2,7.84,0.0,Recorrente,Pix,17.56
+PED0292,2025-04-05,Sul,Eletrônicos,Mouse sem fio,3,146.43,0.0,Recorrente,Cartão de débito,492.0
+PED0296,2025-04-07,Sul,Papelaria,Caneta,1,23.87,0.15,Recorrente,Pix,22.72
+PED0072,2025-04-07,Sudeste,Vestuário,Camiseta,1,245.21,0.0,Novo,Cartão de crédito,245.21
+PED0222,2025-04-07,Sudeste,Vestuário,Camiseta,1,155.43,0.1,Novo,Pix,139.89
+PED0203,2025-04-08,Sul,Vestuário,Tênis,4,191.75,0.0,Recorrente,Pix,859.04
+PED0432,2025-04-08,Sudeste,Alimentos,Suco,2,37.13,0.1,Recorrente,Cartão de crédito,74.85
+PED0128,2025-04-10,Norte,Eletrônicos,Mouse sem fio,2,379.92,0.1,Novo,Cartão de débito,683.86
+PED0047,2025-04-10,Norte,Vestuário,Camiseta,1,129.87,0.1,Recorrente,Cartão de débito,130.91
+PED0364,2025-04-11,Nordeste,Eletrônicos,Fone Bluetooth,1,201.85,0.05,Recorrente,Cartão de débito,214.77
+PED0334,2025-04-13,Sudeste,Alimentos,Biscoito,4,24.2,0.0,Recorrente,Cartão de crédito,108.42
+PED0524,2025-04-13,Nordeste,Vestuário,Camiseta,1,43.93,0.0,Novo,Cartão de crédito,43.93
+PED0590,2025-04-13,Sudeste,Eletrônicos,Fone Bluetooth,1,116.52,0.0,Novo,Cartão de crédito,116.52
+PED0027,2025-04-14,Sudeste,Vestuário,Tênis,2,259.45,0.0,Novo,Cartão de crédito,518.9
+PED0221,2025-04-15,Norte,Casa,Organizador,2,66.4,0.0,Recorrente,Pix,148.74
+PED0075,2025-04-16,Sudeste,Eletrônicos,Carregador,4,89.79,0.0,Novo,Pix,359.16
+PED0314,2025-04-17,Sul,Casa,Organizador,2,118.68,0.1,Recorrente,Pix,239.26
+PED0402,2025-04-18,Centro-Oeste,Papelaria,Agenda,4,23.83,0.0,Novo,Dinheiro,95.32
+PED0365,2025-04-18,Sul,Alimentos,Café,3,44.92,0.0,Recorrente,Pix,150.93
+PED0100,2025-04-18,Nordeste,Papelaria,Caderno,1,27.81,0.05,Novo,Cartão de crédito,26.42
+PED0548,2025-04-18,Sudeste,Eletrônicos,Fone Bluetooth,3,349.45,0.05,Novo,Cartão de crédito,995.93
+PED0373,2025-04-19,Norte,Casa,Jogo de copos,2,166.07,0.0,Novo,Pix,332.14
+PED0209,2025-04-20,Sudeste,Eletrônicos,Fone Bluetooth,1,97.31,0.05,Recorrente,Cartão de débito,103.54
+PED0545,2025-04-20,Centro-Oeste,Eletrônicos,Fone Bluetooth,2,49.87,0.15,Recorrente,Pix,94.95
+PED0032,2025-04-22,Sudeste,Papelaria,Caneta,4,36.75,0.0,Recorrente,Pix,164.64
+PED0408,2025-04-22,Nordeste,Alimentos,Suco,1,49.47,0.05,Novo,Pix,47.0
+PED0368,2025-04-24,Nordeste,Alimentos,Suco,1,43.83,0.0,Novo,Pix,43.83
+PED0315,2025-04-24,Sul,Casa,Organizador,1,21.28,0.05,Recorrente,Pix,22.64
+PED0274,2025-04-25,Nordeste,Vestuário,Camiseta,3,35.57,0.0,Novo,Pix,106.71
+PED0246,2025-04-25,Sul,Alimentos,Biscoito,1,47.06,0.0,Novo,Cartão de crédito,47.06
+PED0421,2025-04-25,Sul,Alimentos,Biscoito,1,8.22,0.05,Novo,Pix,7.81
+PED0051,2025-04-25,Centro-Oeste,Eletrônicos,Fone Bluetooth,1,98.63,0.0,Novo,Pix,98.63
+PED0409,2025-04-25,Sudeste,Eletrônicos,Mouse sem fio,1,306.82,0.0,Novo,Pix,306.82
+PED0122,2025-04-26,Centro-Oeste,Alimentos,Café,1,8.84,0.0,Novo,Cartão de crédito,8.84
+PED0527,2025-04-26,Sudeste,Papelaria,Caneta,1,19.8,0.0,Novo,Cartão de débito,19.8
+PED0311,2025-04-26,Sudeste,Vestuário,Tênis,2,121.45,0.05,Novo,Cartão de crédito,230.76
+PED0438,2025-04-27,Centro-Oeste,Vestuário,Calça,1,170.08,0.05,Recorrente,Cartão de crédito,180.97
+PED0431,2025-04-27,Sudeste,Papelaria,Caderno,1,41.34,0.1,Novo,Pix,37.21
+PED0093,2025-04-28,Nordeste,Vestuário,Camiseta,2,144.79,0.15,Novo,Pix,246.14
+PED0392,2025-04-28,Sudeste,Eletrônicos,Fone Bluetooth,2,250.83,0.05,Novo,Cartão de crédito,476.58
+PED0422,2025-04-28,Sudeste,Eletrônicos,Carregador,1,140.21,0.0,Novo,Dinheiro,140.21
+PED0087,2025-04-29,Centro-Oeste,Alimentos,Café,1,36.01,0.0,Novo,Cartão de débito,36.01
+PED0239,2025-04-29,Centro-Oeste,Eletrônicos,Mouse sem fio,2,297.81,0.0,Recorrente,Pix,667.09
+PED0188,2025-04-29,Nordeste,Eletrônicos,Mouse sem fio,2,365.12,0.05,Novo,Pix,693.73
+PED0505,2025-05-01,Nordeste,Vestuário,Camiseta,1,38.37,0.0,Novo,Pix,38.37
+PED0397,2025-05-02,Sudeste,Alimentos,Suco,1,28.64,0.0,Novo,Cartão de crédito,28.64
+PED0363,2025-05-03,Nordeste,Eletrônicos,Carregador,1,151.35,0.1,Recorrente,Pix,152.56
+PED0103,2025-05-03,Nordeste,Casa,Organizador,3,64.21,0.0,Recorrente,Dinheiro,215.75
+PED0131,2025-05-03,Nordeste,Eletrônicos,Carregador,2,78.28,0.05,Recorrente,Pix,166.58
+PED0297,2025-05-03,Nordeste,Papelaria,Agenda,1,51.61,0.1,Recorrente,Cartão de crédito,52.02
+PED0429,2025-05-04,Sudeste,Eletrônicos,Carregador,1,212.77,0.05,Novo,Pix,202.13
+PED0198,2025-05-04,Nordeste,Papelaria,Agenda,1,70.39,0.1,Recorrente,Cartão de débito,70.95
+PED0121,2025-05-04,Sudeste,Vestuário,Calça,2,221.51,0.1,Novo,Cartão de débito,398.72
+PED0295,2025-05-05,Sudeste,Alimentos,Biscoito,4,26.91,0.0,Novo,Pix,107.64
+PED0074,2025-05-06,Sudeste,Casa,Luminária,5,92.94,0.0,Recorrente,Cartão de débito,520.46
+PED0130,2025-05-06,Sudeste,Vestuário,Calça,1,94.42,0.1,Novo,Dinheiro,84.98
+PED0471,2025-05-06,Sul,Vestuário,Camiseta,2,102.9,0.1,Novo,Pix,185.22
+PED0553,2025-05-07,Norte,Eletrônicos,Fone Bluetooth,1,226.32,0.0,Recorrente,Pix,253.48
+PED0567,2025-05-07,Sudeste,Alimentos,Café,1,53.57,0.05,Recorrente,Cartão de crédito,57.0
+PED0046,2025-05-07,Sul,Alimentos,Suco,2,34.57,0.05,Novo,Pix,65.68
+PED0264,2025-05-10,Sudeste,Eletrônicos,Carregador,1,262.37,0.0,Novo,Dinheiro,262.37
+PED0435,2025-05-10,Centro-Oeste,Eletrônicos,Mouse sem fio,2,288.17,0.0,Recorrente,Cartão de crédito,645.5
+PED0204,2025-05-11,Sudeste,Eletrônicos,Carregador,2,220.65,0.05,Novo,Pix,419.24
+PED0081,2025-05-12,Norte,Alimentos,Biscoito,2,33.17,0.0,Novo,Pix,66.34
+PED0298,2025-05-14,Nordeste,Alimentos,Café,2,16.63,0.1,Recorrente,Cartão de crédito,33.53
+PED0362,2025-05-15,Centro-Oeste,Eletrônicos,Carregador,1,350.58,0.1,Recorrente,Pix,353.38
+PED0170,2025-05-16,Sudeste,Papelaria,Agenda,2,40.68,0.15,Novo,Cartão de crédito,69.16
+PED0161,2025-05-16,Sudeste,Eletrônicos,Carregador,2,329.99,0.0,Recorrente,Pix,739.18
+PED0010,2025-05-17,Centro-Oeste,Vestuário,Calça,1,139.47,0.0,Novo,Pix,139.47
+PED0278,2025-05-19,Nordeste,Vestuário,Camiseta,1,91.4,0.0,Recorrente,Pix,102.37
+PED0488,2025-05-20,Sudeste,Casa,Organizador,3,163.98,0.0,Novo,Cartão de crédito,491.94
+PED0448,2025-05-21,Sudeste,Vestuário,Calça,2,251.54,0.1,Recorrente,Pix,507.1
+PED0037,2025-05-22,Sudeste,Eletrônicos,Carregador,1,246.57,0.0,Novo,Cartão de crédito,246.57
+PED0028,2025-05-22,Norte,Eletrônicos,Carregador,2,105.15,0.1,Novo,Pix,189.27
+PED0482,2025-05-23,Sul,Casa,Jogo de copos,1,71.66,0.1,Recorrente,Pix,72.23
+PED0261,2025-05-23,Sudeste,Eletrônicos,Mouse sem fio,4,73.18,0.05,Recorrente,Cartão de crédito,311.45
+PED0272,2025-05-24,Norte,Eletrônicos,Fone Bluetooth,1,319.14,0.0,Novo,Pix,319.14
+PED0342,2025-05-24,Sudeste,Papelaria,Agenda,1,47.2,0.0,Novo,Pix,47.2
+PED0120,2025-05-25,Sul,Alimentos,Suco,4,51.31,0.1,Recorrente,Cartão de crédito,206.88
+PED0030,2025-05-25,Sudeste,Alimentos,Café,2,29.07,0.0,Novo,Pix,58.14
+PED0528,2025-05-25,Sudeste,Papelaria,Caderno,1,6.18,0.0,Recorrente,Pix,6.92
+PED0318,2025-05-25,Nordeste,Alimentos,Café,1,18.73,0.0,Recorrente,Pix,20.98
+PED0537,2025-05-26,Centro-Oeste,Vestuário,Calça,3,122.93,0.05,Recorrente,Cartão de crédito,392.39
+PED0536,2025-05-28,Nordeste,Casa,Organizador,2,123.2,0.0,Recorrente,Cartão de débito,275.97
+PED0447,2025-05-28,Nordeste,Papelaria,Caderno,1,5.32,0.0,Novo,Cartão de débito,5.32
+PED0033,2025-05-28,Norte,Casa,Organizador,1,112.8,0.0,Novo,Cartão de crédito,112.8
+PED0077,2025-05-28,Sul,Casa,Organizador,1,153.54,0.0,Novo,Cartão de crédito,153.54
+PED0343,2025-05-28,Nordeste,Alimentos,Café,3,27.81,0.1,Novo,Dinheiro,75.09
+PED0352,2025-05-29,Nordeste,Eletrônicos,Mouse sem fio,1,265.55,0.0,Novo,Cartão de crédito,265.55
+PED0513,2025-05-30,Sudeste,Eletrônicos,Mouse sem fio,1,271.55,0.05,Recorrente,Cartão de crédito,288.93
+PED0217,2025-05-30,Sul,Eletrônicos,Mouse sem fio,1,322.81,0.05,Novo,Cartão de crédito,306.67
+PED0583,2025-05-31,Norte,Eletrônicos,Carregador,1,309.04,0.05,Novo,Cartão de débito,293.59
+PED0207,2025-05-31,Sudeste,Eletrônicos,Mouse sem fio,2,409.5,0.0,Recorrente,Cartão de débito,917.28
+PED0500,2025-06-01,Nordeste,Vestuário,Tênis,2,68.19,0.0,Recorrente,Cartão de débito,152.75
+PED0245,2025-06-01,Norte,Vestuário,Calça,5,183.71,0.0,Novo,Pix,918.55
+PED0346,2025-06-03,Nordeste,Alimentos,Café,4,6.72,0.1,Novo,Pix,24.19
+PED0133,2025-06-04,Norte,Vestuário,Tênis,3,248.41,0.15,Novo,Pix,633.45
+PED0247,2025-06-04,Nordeste,Vestuário,Tênis,1,63.02,0.0,Recorrente,Cartão de crédito,70.58
+PED0184,2025-06-04,Sudeste,Casa,Luminária,1,99.16,0.05,Recorrente,Cartão de crédito,105.51
+PED0319,2025-06-04,Nordeste,Casa,Jogo de copos,1,103.7,0.0,Novo,Cartão de débito,103.7
+PED0449,2025-06-04,Sul,Eletrônicos,Fone Bluetooth,1,316.33,0.0,Recorrente,Pix,354.29
+PED0102,2025-06-05,Nordeste,Alimentos,Biscoito,1,37.19,0.1,Novo,Cartão de crédito,33.47
+PED0491,2025-06-05,Nordeste,Alimentos,Biscoito,5,47.15,0.0,Recorrente,Cartão de crédito,264.04
+PED0229,2025-06-05,Sul,Alimentos,Biscoito,2,43.24,0.1,Recorrente,Pix,87.17
+PED0466,2025-06-06,Sul,Alimentos,Café,1,17.88,0.1,Recorrente,Cartão de crédito,18.02
+PED0001,2025-06-06,Centro-Oeste,Alimentos,Biscoito,2,44.61,0.1,Novo,Pix,80.3
+PED0040,2025-06-07,Sul,Alimentos,Café,2,31.37,0.0,Novo,Cartão de crédito,62.74
+PED0138,2025-06-07,Nordeste,Vestuário,Camiseta,2,169.34,0.0,Recorrente,Pix,379.32
+PED0173,2025-06-08,Sudeste,Casa,Luminária,2,54.58,0.05,Novo,Cartão de crédito,103.7
+PED0498,2025-06-08,Sudeste,Alimentos,Suco,1,41.75,0.1,Recorrente,Cartão de crédito,42.08
+PED0253,2025-06-08,Sul,Vestuário,Camiseta,1,56.78,0.0,Recorrente,Cartão de crédito,63.59
+PED0355,2025-06-08,Sul,Vestuário,Calça,2,157.34,0.0,Novo,Pix,314.68
+PED0353,2025-06-09,Nordeste,Vestuário,Calça,3,188.86,0.0,Novo,Pix,566.58
+PED0387,2025-06-09,Nordeste,Alimentos,Biscoito,3,35.68,0.0,Novo,Cartão de crédito,107.04
+PED0506,2025-06-09,Sudeste,Alimentos,Café,1,50.8,0.0,Recorrente,Pix,56.9
+PED0164,2025-06-10,Nordeste,Eletrônicos,Carregador,1,375.61,0.0,Novo,Dinheiro,375.61
+PED0301,2025-06-10,Centro-Oeste,Alimentos,Biscoito,2,26.57,0.0,Recorrente,Pix,59.52
+PED0401,2025-06-10,Norte,Casa,Luminária,1,114.24,0.1,Recorrente,Cartão de crédito,115.15
+PED0405,2025-06-10,Sudeste,Papelaria,Caneta,1,12.97,0.0,Novo,Cartão de crédito,12.97
+PED0282,2025-06-11,Sudeste,Eletrônicos,Fone Bluetooth,1,65.27,0.1,Novo,Cartão de crédito,58.74
+PED0308,2025-06-13,Norte,Alimentos,Biscoito,5,31.26,0.0,Novo,Pix,156.3
+PED0073,2025-06-13,Sul,Alimentos,Café,5,37.12,0.1,Novo,Cartão de débito,167.04
+PED0327,2025-06-13,Nordeste,Alimentos,Suco,1,12.33,0.1,Novo,Cartão de crédito,11.1
+PED0360,2025-06-14,Sudeste,Vestuário,Camiseta,1,27.63,0.0,Recorrente,Cartão de crédito,30.95
+PED0518,2025-06-14,Sudeste,Alimentos,Suco,3,48.35,0.0,Recorrente,Cartão de crédito,162.46
+PED0196,2025-06-15,Nordeste,Eletrônicos,Mouse sem fio,3,415.1,0.1,Novo,Cartão de crédito,1120.77
+PED0236,2025-06-15,Sudeste,Alimentos,Suco,3,9.04,0.1,Recorrente,Cartão de crédito,27.34
+PED0540,2025-06-17,Sudeste,Alimentos,Café,1,9.77,0.0,Recorrente,Cartão de crédito,10.94
+PED0015,2025-06-17,Nordeste,Vestuário,Camiseta,3,204.85,0.0,Novo,Cartão de crédito,614.55
+PED0176,2025-06-20,Sul,Eletrônicos,Mouse sem fio,1,137.24,0.0,Novo,Pix,137.24
+PED0369,2025-06-20,Sudeste,Casa,Jogo de copos,1,165.97,0.0,Novo,Cartão de crédito,165.97
+PED0179,2025-06-21,Sudeste,Papelaria,Caneta,2,50.56,0.1,Recorrente,Cartão de débito,101.93
+PED0407,2025-06-21,Sul,Casa,Organizador,2,65.46,0.0,Recorrente,Cartão de débito,146.63
+PED0507,2025-06-22,Norte,Casa,Luminária,2,177.12,0.05,Novo,Pix,336.53
+PED0024,2025-06-23,Centro-Oeste,Papelaria,Caderno,2,81.51,0.1,Recorrente,Pix,164.32
+PED0490,2025-06-23,Centro-Oeste,Vestuário,Camiseta,1,194.52,0.05,Novo,Cartão de crédito,184.79
+PED0508,2025-06-23,Nordeste,Alimentos,Café,1,53.22,0.05,Novo,Cartão de crédito,50.56
+PED0456,2025-06-24,Sudeste,Eletrônicos,Fone Bluetooth,2,337.84,0.0,Novo,Cartão de débito,675.68
+PED0381,2025-06-24,Sul,Vestuário,Camiseta,3,177.94,0.05,Recorrente,Cartão de crédito,567.98
+PED0290,2025-06-25,Sudeste,Eletrônicos,Mouse sem fio,1,301.44,0.0,Novo,Cartão de crédito,301.44
+PED0258,2025-06-25,Sul,Eletrônicos,Fone Bluetooth,1,302.57,0.1,Novo,Cartão de crédito,272.31
+PED0440,2025-06-26,Nordeste,Alimentos,Café,2,18.49,0.0,Recorrente,Pix,41.42
+PED0568,2025-06-26,Sudeste,Eletrônicos,Mouse sem fio,1,252.38,0.0,Novo,Cartão de crédito,252.38
+PED0321,2025-06-27,Norte,Papelaria,Caderno,1,11.58,0.05,Novo,Pix,11.0
+PED0569,2025-06-28,Sudeste,Casa,Luminária,1,97.21,0.05,Novo,Pix,92.35
+PED0419,2025-06-28,Norte,Eletrônicos,Carregador,4,270.91,0.1,Recorrente,Cartão de crédito,1092.31
+PED0041,2025-06-28,Sudeste,Vestuário,Tênis,1,184.58,0.0,Recorrente,Cartão de débito,206.73
+PED0503,2025-06-29,Sudeste,Papelaria,Agenda,1,19.08,0.0,Novo,Pix,19.08
+PED0307,2025-06-29,Centro-Oeste,Vestuário,Camiseta,2,122.39,0.0,Recorrente,Cartão de crédito,274.15
+PED0580,2025-06-30,Nordeste,Casa,Organizador,2,40.71,0.0,Novo,Cartão de crédito,81.42
+PED0214,2025-06-30,Sudeste,Alimentos,Café,1,30.61,0.15,Recorrente,Pix,29.14
+PED0158,2025-06-30,Sul,Alimentos,Biscoito,1,28.22,0.1,Novo,Pix,25.4
+PED0070,2025-07-01,Centro-Oeste,Vestuário,Tênis,3,90.14,0.0,Novo,Cartão de débito,270.42
+PED0134,2025-07-01,Nordeste,Casa,Organizador,3,84.61,0.0,Recorrente,Cartão de crédito,284.29
+PED0078,2025-07-01,Centro-Oeste,Alimentos,Café,1,12.29,0.1,Novo,Cartão de débito,11.06
+PED0428,2025-07-02,Nordeste,Alimentos,Biscoito,1,51.21,0.0,Novo,Pix,51.21
+PED0474,2025-07-03,Sul,Eletrônicos,Fone Bluetooth,3,158.17,0.1,Novo,Pix,427.06
+PED0011,2025-07-04,Sudeste,Casa,Luminária,1,56.35,0.1,Recorrente,Cartão de crédito,56.8
+PED0470,2025-07-05,Centro-Oeste,Vestuário,Tênis,3,175.62,0.05,Recorrente,Pix,560.58
+PED0489,2025-07-06,Centro-Oeste,Vestuário,Calça,1,35.1,0.0,Recorrente,Cartão de débito,39.31
+PED0468,2025-07-06,Sudeste,Papelaria,Caderno,2,19.83,0.0,Novo,Pix,39.66
+PED0066,2025-07-06,Sudeste,Vestuário,Calça,3,217.57,0.0,Recorrente,Cartão de crédito,731.04
+PED0022,2025-07-06,Centro-Oeste,Casa,Organizador,2,112.96,0.0,Novo,Pix,225.92
+PED0262,2025-07-06,Sudeste,Alimentos,Suco,1,41.99,0.0,Novo,Cartão de crédito,41.99
+PED0399,2025-07-07,Sul,Vestuário,Camiseta,1,255.12,0.0,Recorrente,Pix,285.73
+PED0283,2025-07-08,Sul,Casa,Organizador,2,176.88,0.0,Recorrente,Cartão de débito,396.21
+PED0459,2025-07-08,Sudeste,Alimentos,Biscoito,1,32.34,0.1,Novo,Cartão de crédito,29.11
+PED0034,2025-07-09,Nordeste,Casa,Luminária,1,124.49,0.0,Recorrente,Cartão de débito,139.43
+PED0420,2025-07-09,Centro-Oeste,Papelaria,Agenda,1,34.62,0.0,Novo,Cartão de crédito,34.62
+PED0454,2025-07-09,Nordeste,Eletrônicos,Mouse sem fio,2,128.23,0.1,Novo,Pix,230.81
+PED0592,2025-07-09,Nordeste,Vestuário,Calça,3,123.95,0.05,Novo,Pix,353.26
+PED0439,2025-07-10,Centro-Oeste,Alimentos,Café,1,15.78,0.1,Novo,Pix,14.2
+PED0291,2025-07-10,Nordeste,Alimentos,Biscoito,1,37.49,0.1,Novo,Cartão de crédito,33.74
+PED0146,2025-07-10,Centro-Oeste,Casa,Jogo de copos,4,151.34,0.0,Recorrente,Dinheiro,678.0
+PED0522,2025-07-11,Norte,Casa,Organizador,1,97.63,0.05,Novo,Cartão de crédito,92.75
+PED0017,2025-07-12,Sudeste,Vestuário,Camiseta,3,195.54,0.05,Novo,Cartão de crédito,557.29
+PED0525,2025-07-12,Centro-Oeste,Eletrônicos,Carregador,1,369.03,0.05,Novo,Pix,350.58
+PED0123,2025-07-12,Norte,Eletrônicos,Carregador,1,46.46,0.05,Novo,Cartão de crédito,44.14
+PED0062,2025-07-13,Sul,Vestuário,Tênis,5,36.97,0.0,Novo,Cartão de débito,184.85
+PED0484,2025-07-13,Sudeste,Casa,Luminária,2,49.27,0.0,Novo,Cartão de crédito,98.54
+PED0008,2025-07-13,Norte,Alimentos,Suco,1,53.73,0.0,Novo,Pix,53.73
+PED0277,2025-07-14,Nordeste,Casa,Luminária,5,108.51,0.1,Novo,Cartão de crédito,488.3
+PED0054,2025-07-15,Nordeste,Alimentos,Biscoito,3,30.26,0.0,Recorrente,Cartão de crédito,101.67
+PED0538,2025-07-15,Centro-Oeste,Eletrônicos,Carregador,1,46.36,0.0,Novo,Pix,46.36
+PED0210,2025-07-16,Sul,Vestuário,Camiseta,2,227.23,0.0,Recorrente,Pix,509.0
+PED0374,2025-07-16,Sul,Casa,Jogo de copos,1,147.16,0.0,Recorrente,Pix,164.82
+PED0504,2025-07-16,Sudeste,Vestuário,Camiseta,2,102.96,0.0,Recorrente,Pix,230.63
+PED0370,2025-07-17,Nordeste,Papelaria,Caderno,2,45.95,0.05,Novo,Cartão de crédito,87.3
+PED0036,2025-07-18,Norte,Eletrônicos,Carregador,1,341.34,0.0,Novo,Pix,341.34
+PED0183,2025-07-18,Centro-Oeste,Vestuário,Calça,3,161.77,0.1,Novo,Pix,436.78
+PED0268,2025-07-19,Sudeste,Eletrônicos,Carregador,5,229.67,0.0,Novo,Cartão de crédito,1148.35
+PED0018,2025-07-19,Nordeste,Eletrônicos,Carregador,1,70.73,0.0,Novo,Pix,70.73
+PED0306,2025-07-19,Sudeste,Vestuário,Calça,2,200.73,0.0,Novo,Cartão de crédito,401.46
+PED0443,2025-07-20,Sudeste,Alimentos,Café,1,23.7,0.1,Novo,Cartão de crédito,21.33
+PED0232,2025-07-20,Sudeste,Vestuário,Tênis,2,68.87,0.0,Recorrente,Cartão de débito,154.27
+PED0227,2025-07-20,Sudeste,Eletrônicos,Fone Bluetooth,3,79.92,0.0,Novo,Pix,239.76
+PED0586,2025-07-21,Sudeste,Alimentos,Biscoito,3,21.19,0.0,Recorrente,Cartão de débito,71.2
+PED0029,2025-07-21,Sudeste,Eletrônicos,Fone Bluetooth,4,247.29,0.0,Recorrente,Cartão de crédito,1107.86
+PED0552,2025-07-22,Sul,Eletrônicos,Carregador,3,118.06,0.0,Novo,Cartão de crédito,354.18
+PED0555,2025-07-23,Sudeste,Eletrônicos,Fone Bluetooth,1,239.36,0.05,Novo,Dinheiro,227.39
+PED0406,2025-07-24,Nordeste,Papelaria,Caneta,2,10.44,0.0,Novo,Pix,20.88
+PED0457,2025-07-24,Sul,Papelaria,Agenda,4,29.62,0.0,Novo,Cartão de débito,118.48
+PED0052,2025-07-24,Sul,Eletrônicos,Fone Bluetooth,4,117.38,0.0,Novo,Pix,469.52
+PED0211,2025-07-26,Norte,Alimentos,Suco,1,30.16,0.15,Recorrente,Pix,28.71
+PED0230,2025-07-26,Nordeste,Eletrônicos,Fone Bluetooth,2,180.21,0.0,Novo,Pix,360.42
+PED0385,2025-07-29,Nordeste,Casa,Jogo de copos,2,133.02,0.0,Recorrente,Cartão de crédito,297.96
+PED0356,2025-07-29,Sul,Vestuário,Camiseta,3,232.25,0.0,Recorrente,Cartão de débito,780.36
+PED0143,2025-07-29,Sul,Papelaria,Caderno,1,25.96,0.0,Novo,Cartão de crédito,25.96
+PED0149,2025-07-31,Sudeste,Vestuário,Calça,1,243.98,0.0,Novo,Cartão de crédito,243.98
+PED0510,2025-08-01,Nordeste,Eletrônicos,Fone Bluetooth,4,270.3,0.1,Novo,Pix,973.08
+PED0166,2025-08-01,Norte,Casa,Organizador,1,125.66,0.1,Novo,Pix,113.09
+PED0328,2025-08-02,Sul,Vestuário,Camiseta,1,255.6,0.05,Novo,Cartão de crédito,242.82
+PED0064,2025-08-02,Norte,Alimentos,Suco,2,31.11,0.05,Recorrente,Cartão de débito,66.2
+PED0394,2025-08-04,Nordeste,Alimentos,Café,1,44.54,0.0,Novo,Pix,44.54
+PED0403,2025-08-04,Nordeste,Alimentos,Café,4,9.22,0.05,Recorrente,Dinheiro,39.24
+PED0417,2025-08-04,Sudeste,Eletrônicos,Fone Bluetooth,1,97.98,0.05,Novo,Pix,93.08
+PED0434,2025-08-04,Sul,Alimentos,Suco,4,49.33,0.05,Recorrente,Pix,209.95
+PED0112,2025-08-05,Sudeste,Casa,Luminária,1,34.19,0.0,Recorrente,Cartão de débito,38.29
+PED0163,2025-08-06,Norte,Casa,Jogo de copos,2,65.15,0.0,Recorrente,Cartão de crédito,145.94
+PED0445,2025-08-06,Norte,Casa,Organizador,1,47.47,0.0,Novo,Pix,47.47
+PED0345,2025-08-08,Centro-Oeste,Alimentos,Suco,1,47.72,0.0,Novo,Pix,47.72
+PED0257,2025-08-08,Sudeste,Alimentos,Café,5,39.59,0.0,Novo,Pix,197.95
+PED0069,2025-08-10,Nordeste,Eletrônicos,Carregador,2,355.93,0.0,Novo,Cartão de débito,711.86
+PED0587,2025-08-10,Nordeste,Eletrônicos,Carregador,5,294.24,0.15,Novo,Pix,1250.52
+PED0088,2025-08-11,Sul,Vestuário,Calça,1,175.21,0.1,Novo,Pix,157.69
+PED0427,2025-08-11,Sul,Casa,Luminária,2,79.51,0.15,Novo,Cartão de débito,135.17
+PED0220,2025-08-12,Nordeste,Vestuário,Camiseta,1,234.83,0.1,Recorrente,Cartão de crédito,236.71
+PED0554,2025-08-12,Nordeste,Papelaria,Caneta,2,39.59,0.0,Recorrente,Cartão de crédito,88.68
+PED0451,2025-08-12,Sudeste,Eletrônicos,Fone Bluetooth,2,171.56,0.0,Novo,Cartão de débito,343.12
+PED0376,2025-08-14,Sudeste,Eletrônicos,Carregador,2,267.07,0.1,Novo,Pix,480.73
+PED0423,2025-08-14,Sul,Eletrônicos,Mouse sem fio,1,414.51,0.1,Recorrente,Cartão de crédito,417.83
+PED0396,2025-08-15,Centro-Oeste,Vestuário,Tênis,3,154.0,0.0,Recorrente,Dinheiro,517.44
+PED0464,2025-08-17,Sudeste,Casa,Organizador,1,25.69,0.0,Novo,Pix,25.69
+PED0151,2025-08-17,Nordeste,Alimentos,Café,4,33.02,0.05,Recorrente,Pix,140.53
+PED0141,2025-08-18,Norte,Vestuário,Camiseta,1,217.53,0.0,Novo,Pix,217.53
+PED0105,2025-08-19,Nordeste,Alimentos,Suco,2,18.12,0.1,Recorrente,Pix,36.53
+PED0481,2025-08-20,Nordeste,Vestuário,Calça,1,103.11,0.0,Recorrente,Dinheiro,115.48
+PED0461,2025-08-21,Sul,Vestuário,Calça,2,240.27,0.15,Novo,Cartão de crédito,408.46
+PED0523,2025-08-21,Sudeste,Eletrônicos,Carregador,1,66.63,0.0,Recorrente,Pix,74.63
+PED0266,2025-08-22,Sul,Eletrônicos,Mouse sem fio,4,299.81,0.1,Recorrente,Pix,1208.83
+PED0530,2025-08-22,Sul,Casa,Luminária,2,122.96,0.05,Novo,Cartão de crédito,233.62
+PED0539,2025-08-22,Norte,Eletrônicos,Fone Bluetooth,2,86.06,0.1,Novo,Pix,154.91
+PED0201,2025-08-24,Sudeste,Alimentos,Suco,3,31.64,0.0,Novo,Cartão de débito,94.92
+PED0233,2025-08-25,Nordeste,Papelaria,Agenda,1,6.67,0.0,Novo,Cartão de débito,6.67
+PED0259,2025-08-25,Nordeste,Eletrônicos,Carregador,1,395.61,0.05,Recorrente,Pix,420.93
+PED0344,2025-08-25,Centro-Oeste,Vestuário,Tênis,3,61.42,0.0,Novo,Cartão de crédito,184.26
+PED0354,2025-08-25,Nordeste,Vestuário,Calça,3,164.66,0.0,Novo,Cartão de crédito,493.98
+PED0076,2025-08-25,Nordeste,Casa,Luminária,3,33.67,0.0,Novo,Pix,101.01
+PED0254,2025-08-26,Sul,Casa,Jogo de copos,3,36.95,0.0,Recorrente,Cartão de crédito,124.15
+PED0160,2025-08-26,Centro-Oeste,Alimentos,Café,2,14.92,0.1,Novo,Cartão de débito,26.86
+PED0558,2025-08-27,Norte,Vestuário,Camiseta,2,249.22,0.0,Recorrente,Dinheiro,558.25
+PED0309,2025-08-27,Nordeste,Casa,Jogo de copos,1,34.89,0.0,Novo,Cartão de débito,34.89
+PED0573,2025-08-27,Nordeste,Vestuário,Camiseta,1,35.1,0.0,Recorrente,Pix,39.31
+PED0061,2025-08-27,Nordeste,Alimentos,Suco,2,25.11,0.0,Novo,Dinheiro,50.22
+PED0155,2025-08-27,Sudeste,Eletrônicos,Mouse sem fio,4,377.91,0.15,Recorrente,Cartão de débito,1439.08
+PED0273,2025-08-28,Sul,Eletrônicos,Carregador,1,107.16,0.0,Novo,Cartão de crédito,107.16
+PED0333,2025-08-28,Centro-Oeste,Alimentos,Suco,5,26.0,0.05,Novo,Cartão de crédito,123.5
+PED0404,2025-08-29,Nordeste,Eletrônicos,Carregador,1,335.41,0.05,Recorrente,Cartão de crédito,356.88
+PED0293,2025-08-30,Nordeste,Papelaria,Caneta,2,7.7,0.1,Recorrente,Dinheiro,15.52
+PED0038,2025-08-30,Sudeste,Vestuário,Calça,1,167.46,0.1,Novo,Cartão de débito,150.71
+PED0256,2025-08-30,Centro-Oeste,Alimentos,Café,1,22.57,0.1,Novo,Pix,20.31
+PED0521,2025-08-31,Sudeste,Alimentos,Biscoito,1,17.87,0.1,Novo,Cartão de crédito,16.08
+PED0135,2025-08-31,Norte,Vestuário,Tênis,2,132.34,0.0,Recorrente,Cartão de débito,296.44
+PED0117,2025-09-01,Sudeste,Alimentos,Biscoito,2,36.0,0.05,Novo,Dinheiro,68.4
+PED0193,2025-09-02,Nordeste,Eletrônicos,Fone Bluetooth,1,236.68,0.1,Novo,Cartão de crédito,213.01
+PED0304,2025-09-02,Centro-Oeste,Vestuário,Camiseta,4,245.79,0.0,Novo,Cartão de crédito,983.16
+PED0012,2025-09-02,Sudeste,Papelaria,Caderno,1,46.74,0.1,Recorrente,Pix,47.11
+PED0379,2025-09-03,Sudeste,Vestuário,Tênis,1,159.85,0.0,Recorrente,Cartão de crédito,179.03
+PED0287,2025-09-03,Nordeste,Eletrônicos,Mouse sem fio,1,128.23,0.0,Recorrente,Cartão de débito,143.62
+PED0597,2025-09-03,Nordeste,Alimentos,Café,1,53.31,0.0,Novo,Pix,53.31
+PED0411,2025-09-04,Sudeste,Alimentos,Suco,5,52.41,0.1,Novo,Cartão de débito,235.84
+PED0559,2025-09-05,Centro-Oeste,Vestuário,Camiseta,5,108.47,0.05,Recorrente,Pix,577.06
+PED0517,2025-09-05,Nordeste,Casa,Luminária,1,24.51,0.0,Novo,Pix,24.51
+PED0157,2025-09-08,Nordeste,Casa,Organizador,2,87.43,0.1,Novo,Dinheiro,157.37
+PED0398,2025-09-08,Norte,Casa,Luminária,2,124.13,0.0,Novo,Pix,248.26
+PED0496,2025-09-09,Centro-Oeste,Vestuário,Camiseta,1,39.96,0.05,Novo,Cartão de crédito,37.96
+PED0019,2025-09-10,Nordeste,Alimentos,Café,2,36.58,0.0,Recorrente,Dinheiro,81.94
+PED0336,2025-09-11,Nordeste,Vestuário,Tênis,2,259.31,0.0,Novo,Pix,518.62
+PED0126,2025-09-11,Norte,Vestuário,Calça,1,131.01,0.0,Recorrente,Cartão de crédito,146.73
+PED0285,2025-09-11,Nordeste,Vestuário,Camiseta,2,76.7,0.1,Recorrente,Cartão de débito,154.63
+PED0255,2025-09-12,Nordeste,Casa,Organizador,1,121.32,0.0,Novo,Cartão de crédito,121.32
+PED0566,2025-09-13,Sul,Alimentos,Biscoito,2,48.97,0.0,Novo,Pix,97.94
+PED0324,2025-09-14,Sudeste,Vestuário,Camiseta,1,77.13,0.1,Recorrente,Cartão de débito,77.75
+PED0067,2025-09-14,Sudeste,Vestuário,Tênis,4,32.96,0.05,Novo,Cartão de crédito,125.25
+PED0441,2025-09-14,Norte,Alimentos,Café,1,27.1,0.0,Recorrente,Pix,30.35
+PED0544,2025-09-15,Sudeste,Papelaria,Caneta,1,64.58,0.05,Recorrente,Pix,68.71
+PED0006,2025-09-15,Sudeste,Papelaria,Caneta,2,30.71,0.0,Novo,Cartão de débito,61.42
+PED0478,2025-09-16,Centro-Oeste,Vestuário,Calça,1,62.48,0.0,Novo,Pix,62.48
+PED0414,2025-09-17,Sul,Papelaria,Caderno,2,35.85,0.1,Novo,Cartão de crédito,64.53
+PED0533,2025-09-18,Norte,Vestuário,Calça,3,243.97,0.0,Recorrente,Pix,819.74
+PED0108,2025-09-18,Sudeste,Casa,Jogo de copos,1,127.89,0.0,Recorrente,Pix,143.24
+PED0549,2025-09-18,Centro-Oeste,Alimentos,Café,1,39.78,0.0,Novo,Cartão de débito,39.78
+PED0509,2025-09-19,Sul,Vestuário,Tênis,2,193.01,0.1,Recorrente,Pix,389.11
+PED0300,2025-09-19,Sudeste,Alimentos,Café,1,23.82,0.0,Recorrente,Cartão de débito,26.68
+PED0202,2025-09-19,Nordeste,Papelaria,Agenda,1,35.42,0.05,Novo,Cartão de débito,33.65
+PED0147,2025-09-19,Nordeste,Casa,Organizador,1,160.15,0.05,Novo,Cartão de débito,152.14
+PED0197,2025-09-20,Norte,Vestuário,Calça,1,63.98,0.05,Novo,Pix,60.78
+PED0185,2025-09-20,Sul,Alimentos,Café,2,45.89,0.05,Recorrente,Cartão de débito,97.65
+PED0240,2025-09-21,Sudeste,Eletrônicos,Carregador,3,241.91,0.0,Recorrente,Pix,812.82
+PED0562,2025-09-22,Sudeste,Casa,Organizador,1,166.9,0.0,Novo,Cartão de crédito,166.9
+PED0584,2025-09-22,Nordeste,Vestuário,Tênis,1,217.66,0.0,Novo,Cartão de crédito,217.66
+PED0416,2025-09-23,Nordeste,Casa,Organizador,1,110.46,0.1,Novo,Pix,99.41
+PED0462,2025-09-24,Sudeste,Eletrônicos,Carregador,5,363.85,0.0,Recorrente,Cartão de débito,2037.56
+PED0366,2025-09-24,Centro-Oeste,Vestuário,Camiseta,1,250.06,0.0,Novo,Cartão de crédito,250.06
+PED0249,2025-09-25,Nordeste,Casa,Jogo de copos,1,25.92,0.0,Recorrente,Cartão de crédito,29.03
+PED0003,2025-09-26,Sul,Alimentos,Biscoito,1,45.29,0.0,Recorrente,Pix,50.72
+PED0335,2025-09-27,Sudeste,Eletrônicos,Mouse sem fio,2,100.96,0.05,Novo,Cartão de crédito,191.82
+PED0323,2025-09-28,Sudeste,Casa,Jogo de copos,1,106.84,0.0,Recorrente,Cartão de débito,119.66
+PED0095,2025-09-29,Sul,Casa,Jogo de copos,1,73.03,0.05,Novo,Cartão de débito,69.38
+PED0055,2025-09-30,Sul,Alimentos,Suco,3,10.29,0.0,Novo,Cartão de débito,30.87
+PED0383,2025-09-30,Sudeste,Alimentos,Café,3,30.29,0.0,Novo,Cartão de débito,90.87
+PED0107,2025-10-02,Sudeste,Vestuário,Tênis,1,170.15,0.0,Recorrente,Cartão de crédito,190.57
+PED0325,2025-10-02,Nordeste,Alimentos,Biscoito,1,52.07,0.05,Recorrente,Cartão de crédito,55.4
+PED0289,2025-10-02,Nordeste,Vestuário,Calça,2,219.21,0.1,Recorrente,Pix,441.93
+PED0284,2025-10-03,Centro-Oeste,Casa,Organizador,1,137.73,0.05,Novo,Pix,130.84
+PED0005,2025-10-04,Sul,Eletrônicos,Mouse sem fio,2,156.53,0.05,Novo,Cartão de débito,297.41
+PED0477,2025-10-04,Sudeste,Vestuário,Camiseta,2,173.62,0.05,Recorrente,Pix,369.46
+PED0384,2025-10-07,Centro-Oeste,Vestuário,Tênis,1,217.59,0.0,Novo,Dinheiro,217.59
+PED0430,2025-10-08,Centro-Oeste,Alimentos,Suco,2,42.48,0.1,Novo,Pix,76.46
+PED0341,2025-10-08,Nordeste,Eletrônicos,Mouse sem fio,4,100.94,0.0,Recorrente,Pix,452.21
+PED0265,2025-10-09,Norte,Papelaria,Caneta,1,32.62,0.15,Recorrente,Pix,31.05
+PED0563,2025-10-09,Sudeste,Alimentos,Suco,1,10.74,0.05,Novo,Dinheiro,10.2
+PED0426,2025-10-09,Nordeste,Alimentos,Biscoito,1,14.22,0.1,Recorrente,Cartão de crédito,14.33
+PED0039,2025-10-10,Sudeste,Casa,Organizador,3,62.25,0.0,Novo,Cartão de crédito,186.75
+PED0463,2025-10-13,Nordeste,Papelaria,Caneta,1,41.71,0.0,Recorrente,Cartão de crédito,46.72
+PED0497,2025-10-14,Nordeste,Vestuário,Camiseta,2,175.28,0.05,Novo,Cartão de crédito,333.03
+PED0063,2025-10-16,Nordeste,Vestuário,Tênis,5,232.66,0.05,Novo,Pix,1105.14
+PED0332,2025-10-16,Nordeste,Casa,Jogo de copos,3,51.05,0.15,Novo,Pix,130.18
+PED0550,2025-10-16,Sul,Vestuário,Tênis,1,57.67,0.0,Novo,Pix,57.67
+PED0485,2025-10-18,Sul,Eletrônicos,Fone Bluetooth,1,93.33,0.0,Novo,Dinheiro,93.33
+PED0250,2025-10-18,Sul,Vestuário,Tênis,1,202.21,0.1,Novo,Pix,181.99
+PED0480,2025-10-18,Nordeste,Vestuário,Tênis,2,89.12,0.15,Novo,Cartão de débito,151.5
+PED0215,2025-10-19,Nordeste,Alimentos,Suco,1,22.76,0.1,Novo,Pix,20.48
+PED0458,2025-10-19,Nordeste,Vestuário,Tênis,3,73.24,0.0,Recorrente,Pix,246.09
+PED0444,2025-10-19,Sudeste,Eletrônicos,Carregador,1,212.26,0.0,Novo,Pix,212.26
+PED0079,2025-10-19,Nordeste,Vestuário,Camiseta,2,153.92,0.0,Recorrente,Pix,344.78
+PED0320,2025-10-20,Sudeste,Papelaria,Caneta,1,4.08,0.15,Novo,Pix,3.47
+PED0455,2025-10-22,Nordeste,Eletrônicos,Fone Bluetooth,4,292.24,0.0,Recorrente,Cartão de crédito,1309.24
+PED0572,2025-10-22,Sudeste,Alimentos,Suco,1,20.44,0.0,Recorrente,Cartão de crédito,22.89
+PED0004,2025-10-23,Sudeste,Alimentos,Suco,2,17.36,0.15,Recorrente,Cartão de crédito,33.05
+PED0269,2025-10-24,Norte,Eletrônicos,Mouse sem fio,1,268.45,0.1,Recorrente,Dinheiro,270.6
+PED0025,2025-10-24,Sul,Alimentos,Café,2,38.22,0.05,Novo,Pix,72.62
+PED0014,2025-10-24,Sul,Alimentos,Café,1,11.19,0.05,Novo,Pix,10.63
+PED0235,2025-10-24,Sudeste,Papelaria,Caderno,1,71.83,0.05,Novo,Cartão de crédito,68.24
+PED0351,2025-10-25,Sudeste,Vestuário,Camiseta,2,185.74,0.0,Novo,Pix,371.48
+PED0337,2025-10-26,Sul,Eletrônicos,Mouse sem fio,1,288.29,0.1,Recorrente,Cartão de crédito,290.6
+PED0280,2025-10-27,Sudeste,Alimentos,Biscoito,1,51.17,0.0,Novo,Dinheiro,51.17
+PED0085,2025-10-27,Sudeste,Eletrônicos,Carregador,1,383.43,0.0,Recorrente,Cartão de débito,429.44
+PED0275,2025-10-27,Sudeste,Alimentos,Café,1,39.68,0.0,Novo,Cartão de crédito,39.68
+PED0020,2025-10-27,Norte,Alimentos,Suco,2,42.87,0.0,Novo,Cartão de crédito,85.74
+PED0056,2025-10-30,Nordeste,Alimentos,Café,5,21.92,0.0,Recorrente,Pix,122.75
+PED0310,2025-10-30,Nordeste,Eletrônicos,Fone Bluetooth,1,200.57,0.0,Recorrente,Pix,224.64
+PED0424,2025-10-30,Sudeste,Eletrônicos,Fone Bluetooth,1,309.79,0.0,Novo,Cartão de débito,309.79
+PED0089,2025-10-31,Sudeste,Eletrônicos,Mouse sem fio,3,51.18,0.0,Novo,Dinheiro,153.54
+PED0588,2025-11-02,Sul,Casa,Jogo de copos,1,23.44,0.1,Recorrente,Cartão de débito,23.63
+PED0386,2025-11-02,Sul,Papelaria,Caneta,1,62.01,0.0,Recorrente,Cartão de débito,69.45
+PED0187,2025-11-03,Sudeste,Casa,Jogo de copos,1,147.69,0.05,Recorrente,Pix,157.14
+PED0276,2025-11-06,Sul,Vestuário,Tênis,2,34.39,0.0,Novo,Cartão de crédito,68.78
+PED0195,2025-11-06,Norte,Eletrônicos,Mouse sem fio,1,373.4,0.0,Recorrente,Pix,418.21
+PED0206,2025-11-07,Nordeste,Casa,Organizador,3,45.6,0.05,Novo,Cartão de crédito,129.96
+PED0312,2025-11-07,Sul,Vestuário,Camiseta,2,155.88,0.0,Novo,Cartão de crédito,311.76
+PED0476,2025-11-09,Nordeste,Casa,Jogo de copos,1,124.34,0.0,Recorrente,Pix,139.26
+PED0099,2025-11-09,Sudeste,Eletrônicos,Mouse sem fio,1,164.87,0.05,Recorrente,Cartão de crédito,175.42
+PED0526,2025-11-10,Sudeste,Casa,Organizador,5,41.21,0.0,Novo,Pix,206.05
+PED0043,2025-11-12,Norte,Alimentos,Biscoito,1,16.09,0.0,Novo,Cartão de crédito,16.09
+PED0436,2025-11-12,Sudeste,Casa,Jogo de copos,3,144.82,0.15,Novo,Pix,369.29
+PED0026,2025-11-12,Centro-Oeste,Eletrônicos,Mouse sem fio,1,208.92,0.1,Recorrente,Cartão de débito,210.59
+PED0044,2025-11-13,Nordeste,Casa,Luminária,4,136.91,0.0,Novo,Cartão de crédito,547.64
+PED0433,2025-11-13,Sudeste,Alimentos,Suco,1,17.43,0.05,Recorrente,Pix,18.55
+PED0097,2025-11-13,Sudeste,Casa,Jogo de copos,2,78.8,0.0,Novo,Cartão de crédito,157.6
+PED0098,2025-11-16,Sudeste,Eletrônicos,Mouse sem fio,1,408.72,0.0,Novo,Cartão de crédito,408.72
+PED0565,2025-11-18,Nordeste,Alimentos,Café,2,45.1,0.1,Novo,Cartão de crédito,81.18
+PED0092,2025-11-18,Sul,Alimentos,Biscoito,3,23.86,0.05,Recorrente,Pix,76.16
+PED0016,2025-11-18,Sudeste,Casa,Jogo de copos,2,33.7,0.0,Novo,Pix,67.4
+PED0371,2025-11-18,Nordeste,Alimentos,Café,1,12.85,0.0,Novo,Pix,12.85
+PED0181,2025-11-18,Nordeste,Papelaria,Caderno,3,40.23,0.0,Novo,Cartão de crédito,120.69
+PED0339,2025-11-19,Sul,Eletrônicos,Mouse sem fio,3,391.07,0.1,Recorrente,Pix,1182.6
+PED0596,2025-11-19,Nordeste,Casa,Organizador,5,97.63,0.05,Novo,Pix,463.74
+PED0541,2025-11-19,Nordeste,Papelaria,Caneta,1,60.8,0.05,Novo,Pix,57.76
+PED0446,2025-11-20,Nordeste,Alimentos,Biscoito,1,41.58,0.05,Novo,Dinheiro,39.5
+PED0425,2025-11-22,Sudeste,Vestuário,Tênis,4,26.17,0.1,Novo,Pix,94.21
+PED0281,2025-11-23,Centro-Oeste,Eletrônicos,Carregador,1,299.68,0.1,Novo,Cartão de crédito,269.71
+PED0599,2025-11-23,Nordeste,Papelaria,Agenda,1,42.82,0.0,Novo,Cartão de débito,42.82
+PED0241,2025-11-23,Norte,Alimentos,Biscoito,1,50.96,0.1,Novo,Pix,45.86
+PED0560,2025-11-25,Sudeste,Vestuário,Camiseta,1,100.69,0.0,Recorrente,Dinheiro,112.77
+PED0589,2025-11-26,Nordeste,Eletrônicos,Fone Bluetooth,2,80.34,0.1,Recorrente,Pix,161.97
+PED0248,2025-11-26,Sudeste,Vestuário,Tênis,2,212.89,0.15,Novo,Cartão de crédito,361.91
+PED0260,2025-11-27,Sudeste,Vestuário,Calça,1,115.57,0.0,Novo,Cartão de débito,115.57
+PED0400,2025-11-27,Nordeste,Vestuário,Camiseta,2,48.05,0.0,Novo,Cartão de crédito,96.1
+PED0153,2025-11-28,Nordeste,Eletrônicos,Fone Bluetooth,3,135.49,0.0,Novo,Cartão de crédito,406.47
+PED0514,2025-11-28,Sul,Casa,Jogo de copos,1,177.83,0.0,Recorrente,Cartão de débito,199.17
+PED0410,2025-11-28,Centro-Oeste,Papelaria,Agenda,1,26.57,0.05,Novo,Dinheiro,25.24
+PED0460,2025-11-28,Sudeste,Alimentos,Biscoito,1,50.95,0.0,Novo,Pix,50.95
+PED0060,2025-11-29,Nordeste,Eletrônicos,Carregador,1,273.25,0.05,Recorrente,Pix,290.74
+PED0338,2025-11-29,Nordeste,Alimentos,Biscoito,3,53.4,0.0,Recorrente,Cartão de débito,179.42
+PED0575,2025-11-30,Sudeste,Alimentos,Café,1,8.59,0.15,Recorrente,Pix,8.18
+PED0418,2025-12-01,Sudeste,Alimentos,Café,4,18.35,0.1,Novo,Cartão de crédito,66.06
+PED0570,2025-12-02,Norte,Vestuário,Camiseta,2,33.77,0.0,Recorrente,Cartão de crédito,75.64
+PED0372,2025-12-03,Norte,Casa,Luminária,1,19.91,0.05,Novo,Cartão de débito,18.91
+PED0035,2025-12-03,Norte,Vestuário,Calça,1,175.76,0.0,Novo,Pix,175.76
+PED0048,2025-12-03,Sudeste,Casa,Luminária,2,157.99,0.05,Novo,Pix,300.18
+PED0288,2025-12-04,Nordeste,Casa,Organizador,1,91.1,0.0,Novo,Pix,91.1
+PED0083,2025-12-05,Norte,Alimentos,Suco,1,50.61,0.1,Novo,Cartão de crédito,45.55
+PED0226,2025-12-06,Norte,Papelaria,Caderno,1,61.24,0.0,Novo,Pix,61.24
+PED0593,2025-12-06,Sul,Casa,Jogo de copos,1,88.21,0.0,Novo,Pix,88.21
+PED0557,2025-12-07,Norte,Casa,Luminária,2,39.47,0.1,Novo,Cartão de crédito,71.05
+PED0359,2025-12-07,Centro-Oeste,Vestuário,Tênis,1,82.49,0.1,Recorrente,Pix,83.15
+PED0129,2025-12-07,Centro-Oeste,Eletrônicos,Carregador,1,91.65,0.1,Novo,Cartão de débito,82.49
+PED0106,2025-12-11,Sudeste,Alimentos,Café,1,28.19,0.1,Recorrente,Pix,28.42
+PED0205,2025-12-11,Nordeste,Eletrônicos,Mouse sem fio,1,131.23,0.05,Novo,Cartão de crédito,124.67
+PED0579,2025-12-12,Nordeste,Alimentos,Suco,1,52.58,0.0,Novo,Pix,52.58
+PED0252,2025-12-12,Nordeste,Alimentos,Biscoito,1,30.7,0.05,Recorrente,Dinheiro,32.66
+PED0116,2025-12-12,Nordeste,Alimentos,Biscoito,1,46.34,0.0,Recorrente,Cartão de crédito,51.9
+PED0302,2025-12-13,Nordeste,Eletrônicos,Mouse sem fio,1,350.64,0.0,Recorrente,Cartão de crédito,392.72
+PED0442,2025-12-14,Sudeste,Eletrônicos,Mouse sem fio,1,136.68,0.0,Novo,Pix,136.68
+PED0316,2025-12-14,Sul,Casa,Luminária,4,58.43,0.05,Novo,Pix,222.03
+PED0142,2025-12-15,Norte,Vestuário,Tênis,1,140.82,0.0,Recorrente,Pix,157.72
+PED0104,2025-12-17,Sul,Papelaria,Agenda,1,60.11,0.1,Novo,Pix,54.1
+PED0413,2025-12-18,Centro-Oeste,Eletrônicos,Mouse sem fio,3,133.0,0.15,Recorrente,Cartão de crédito,379.85
+PED0237,2025-12-18,Sudeste,Vestuário,Calça,4,212.42,0.0,Novo,Cartão de débito,849.68
+PED0542,2025-12-18,Sudeste,Vestuário,Calça,1,210.8,0.05,Novo,Pix,200.26
+PED0437,2025-12-18,Nordeste,Eletrônicos,Mouse sem fio,1,230.83,0.0,Novo,Pix,230.83
+PED0322,2025-12-19,Sudeste,Vestuário,Camiseta,1,154.17,0.0,Novo,Cartão de crédito,154.17
+PED0159,2025-12-20,Norte,Alimentos,Biscoito,3,46.15,0.0,Recorrente,Cartão de crédito,155.06
+PED0571,2025-12-20,Nordeste,Casa,Jogo de copos,1,34.43,0.0,Recorrente,Cartão de crédito,38.56
+PED0182,2025-12-24,Sul,Papelaria,Caneta,1,36.29,0.05,Novo,Pix,34.48
+PED0243,2025-12-24,Sudeste,Casa,Luminária,2,29.74,0.1,Novo,Cartão de débito,53.53
+PED0501,2025-12-26,Norte,Alimentos,Biscoito,4,34.93,0.0,Recorrente,Dinheiro,156.49
+PED0556,2025-12-26,Norte,Casa,Jogo de copos,3,34.19,0.0,Novo,Cartão de crédito,102.57
+PED0178,2025-12-28,Nordeste,Papelaria,Caneta,4,76.51,0.1,Recorrente,Pix,308.49
+PED0145,2025-12-28,Sudeste,Vestuário,Camiseta,3,227.31,0.1,Recorrente,Cartão de crédito,687.39
+PED0535,2025-12-28,Sul,Eletrônicos,Fone Bluetooth,1,388.76,0.0,Recorrente,Cartão de débito,435.41
+PED0127,2025-12-28,Nordeste,Casa,Jogo de copos,1,142.36,0.0,Novo,Pix,142.36
+PED0114,2025-12-28,Sul,Vestuário,Calça,2,28.71,0.0,Novo,Cartão de débito,57.42
+PED0591,2025-12-29,Centro-Oeste,Papelaria,Agenda,2,54.91,0.0,Recorrente,Cartão de crédito,123.0
+PED0585,2025-12-30,Nordeste,Papelaria,Caderno,1,47.2,0.15,Novo,Dinheiro,40.12
+PED0546,2025-12-30,Nordeste,Vestuário,Calça,1,90.94,0.0,Recorrente,Pix,101.85
+PED0180,2025-12-30,Sul,Alimentos,Café,1,28.36,0.05,Novo,Pix,26.94
+PED0223,2025-12-30,Nordeste,Alimentos,Café,1,18.6,0.0,Novo,Cartão de crédito,18.6
+PED0450,2025-12-30,Nordeste,Vestuário,Tênis,1,229.24,0.0,Recorrente,Cartão de crédito,256.75
+PED0347,2025-12-31,Sudeste,Papelaria,Caderno,1,84.95,0.0,Novo,Dinheiro,84.95
